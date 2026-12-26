@@ -1,0 +1,16 @@
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.tfplan
+*.pem
+*.key
+techfest-key
+id_rsa
+id_ed25519
+.env
+.aws/
+*.log
+crash.log
+
